@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: kaalix-jupyter-terminal
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: true
+    envVars:
+      - key: JUPYTER_TOKEN
+        generateValue: true
